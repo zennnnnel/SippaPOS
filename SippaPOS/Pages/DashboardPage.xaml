@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SippaPOS.Pages.DashboardPage"
+             Title="DashboardPage">
+
+    <Grid>
+        <!-- Background Image -->
+        <Image Source="boba.jpg"
+               Aspect="AspectFill" />
+
+        <!-- Optional overlay (darkens image for readability) -->
+        <BoxView Color="#80000000" />
+        
+        <VerticalStackLayout Padding="30" Spacing="20">
+            <Label Text="Dashboard" FontSize="24"/>
+
+            <Button Text="View Menu" Clicked="GoMenu"/>
+            <Button Text="View Cart" Clicked="GoCart"/>
+            <Button Text="Order History" Clicked="GoOrders"/>
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>

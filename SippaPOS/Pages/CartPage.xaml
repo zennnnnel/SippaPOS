@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SippaPOS.Pages.CartPage"
+             Title="CartPage">
+
+    <VerticalStackLayout Padding="20">
+        <CollectionView x:Name="cartList">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="5">
+                        <HorizontalStackLayout>
+                            <Label Text="{Binding Name}" WidthRequest="150"/>
+                            <Label Text="{Binding Price, StringFormat='₱{0}'}"/>
+
+                            <Button Text="Remove"
+                                Clicked="RemoveItem"/>
+                        </HorizontalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Label x:Name="totalLabel" FontSize="20"/>
+
+        <Button Text="Checkout" Clicked="Checkout"/>
+    </VerticalStackLayout>
+</ContentPage>
